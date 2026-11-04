@@ -15,6 +15,9 @@ change in this application.
 * __[maintenance]__
 Update dependency `node-abi` to 3.101.0.
 
+* __[maintenance]__
+Update dependency `semver` to 7.8.6.
+
 ## Version 7.0.13 (2026-07-17)
 
 * __[maintenance]__
