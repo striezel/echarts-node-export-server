@@ -21,6 +21,9 @@ Update dependency `semver` to 7.8.6.
 * __[maintenance]__
 Update dependency `string_decoder` to 1.4.0.
 
+* __[maintenance]__
+Update dependency `tar-fs` to 2.1.6.
+
 ## Version 7.0.13 (2026-07-17)
 
 * __[maintenance]__
