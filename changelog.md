@@ -13,6 +13,9 @@ change in this application.
 ## Next Version (2026-09-??)
 
 * __[maintenance]__
+Update Dockerfile to use Node.js 26 instead of Node.js 24.
+
+* __[maintenance]__
 Update dependency `node-abi` to 3.104.0.
 
 * __[maintenance]__
