@@ -1,6 +1,6 @@
 /*
     ECharts offline image export server with Node.js
-    Copyright (C) 2018, 2021, 2022, 2023, 2025  Dirk Stolle
+    Copyright (C) 2018, 2021, 2022, 2023, 2025, 2026  Dirk Stolle
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -21,7 +21,6 @@
 const http = require('http');
 const path = require('path');
 const ssr = require('./ssr.js');
-const url = require('url');
 
 // Use hostname from environment variable HOST, if it is set.
 const hostname = process.env.HOST || 'localhost';
@@ -42,8 +41,7 @@ const port = (parsedPort && parsedPort > 0 && parsedPort < 65536) ? parsedPort :
 
 const server = http.createServer(function(req, res) {
   // ---- Handle invalid URL requests ----
-  const file = url.parse(req.url);
-  if (file.pathname !== '/') {
+  if (req.url !== '/') {
     // It is an invalid file request.
     res.statusCode = 404;
     res.setHeader('Content-Type', 'text/plain');
