@@ -13,10 +13,13 @@ change in this application.
 ## Next Version (2026-09-??)
 
 * __[maintenance]__
-Update dependency `node-abi` to 3.101.0.
+Update dependency `node-abi` to 3.104.0.
 
 * __[maintenance]__
 Update dependency `semver` to 7.8.6.
+
+* __[maintenance]__
+Update dependency `string_decoder` to 1.4.0.
 
 ## Version 7.0.13 (2026-07-17)
 
