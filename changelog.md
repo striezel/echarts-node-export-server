@@ -10,6 +10,11 @@ Since [ECharts](https://echarts.apache.org/) is the main dependency of this
 application, major version changes in ECharts will also trigger a major version
 change in this application.
 
+## Next Version (2026-12-??)
+
+* __[maintenance]__
+Update dependency `canvas` to 3.2.5.
+
 ## Version 7.0.15 (2026-12-08)
 
 * __[maintenance]__
